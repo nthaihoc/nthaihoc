@@ -4,10 +4,10 @@ I'm an **AI Research Engineer** building clean, production-ready AI systems that
 
 ### 🔬 Research Interests
 
-- **Computer Vision & Medical Imaging** — Applied visual recognition and diagnostic imaging models for healthcare.
-- **Speech Processing & Educational AI** — Spoken language understanding and automated pronunciation assessment.
-- **Large Language & Vision-Language Models (LLMs / VLMs)** — Reasoning, alignment, and multimodal applications.
-- **End-to-End MLOps & LLMOps** — Architecting, deploying, and maintaining reliable AI pipelines from research to production.
+- **Computer Vision & Medical Imaging** - Applied visual recognition and diagnostic imaging models for healthcare.
+- **Speech Processing & Educational AI** - Spoken language understanding and automated pronunciation assessment.
+- **Large Language & Vision-Language Models (LLMs / VLMs)** - Reasoning, alignment, and multimodal applications.
+- **End-to-End MLOps & LLMOps** - Architecting, deploying, and maintaining reliable AI pipelines from research to production.
 
 ### 🛠️ Tech Stack
 
